@@ -7,6 +7,29 @@
 
 Proyecto de organización y análisis de información escolar para 500 estudiantes de primaria y secundaria.
 
+## ¿Qué es?
+
+Es una propuesta de sistema de gestión de datos educativos que permite
+organizar la información de los estudiantes en un solo lugar.
+
+Incluye datos de matrícula, cursos, asistencia y calificaciones.
+La información se almacena de forma organizada para facilitar su consulta
+y análisis.
+
+## ¿Para qué se puede aplicar?
+
+Este tipo de sistema puede utilizarse en instituciones educativas para:
+
+- Consultar la información de los estudiantes.
+- Llevar el control de matrículas y asistencia.
+- Revisar las calificaciones por curso y período.
+- Identificar inasistencias frecuentes.
+- Analizar el rendimiento académico.
+- Elaborar reportes para docentes y personal administrativo.
+- Apoyar la planificación y gestión del colegio.
+
+
+
 ## 1. Vista general
 
 <img src="screenshots/vista-previa-analitica.svg" width="850">
