@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="560" viewBox="0 0 1500 560">
+<rect width="1500" height="560" rx="24" fill="#f4f7fb"/>
+<text x="70" y="75" font-family="Arial" font-size="34" font-weight="700" fill="#132b49">Arquitectura del proyecto</text>
+<text x="70" y="112" font-family="Arial" font-size="18" fill="#52657d">Flujo de datos, controles y capa analítica propuesta</text>
+<g font-family="Arial">
+ <rect x="65" y="205" width="285" height="190" rx="18" fill="#ffffff" stroke="#c7d4e3" stroke-width="2"/>
+ <rect x="415" y="205" width="285" height="190" rx="18" fill="#ffffff" stroke="#c7d4e3" stroke-width="2"/>
+ <rect x="765" y="205" width="285" height="190" rx="18" fill="#ffffff" stroke="#c7d4e3" stroke-width="2"/>
+ <rect x="1115" y="205" width="320" height="190" rx="18" fill="#ffffff" stroke="#c7d4e3" stroke-width="2"/>
+ <g fill="#17365d" font-size="25" font-weight="700">
+  <text x="95" y="260">01 · CSV</text><text x="445" y="260">02 · Python</text><text x="795" y="260">03 · MySQL</text><text x="1145" y="260">04 · Power BI</text>
+ </g>
+ <g fill="#53677f" font-size="17">
+  <text x="95" y="305">13 archivos de datos</text><text x="95" y="335">UTF-8 · datos sintéticos</text>
+  <text x="445" y="305">Generación reproducible</text><text x="445" y="335">48 controles aprobados</text>
+  <text x="795" y="305">Modelo relacional</text><text x="795" y="335">SQL listo para ejecutar</text>
+  <text x="1145" y="305">Medidas DAX y tema</text><text x="1145" y="335">PBIX pendiente</text>
+ </g>
+ <g stroke="#d0a64f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M350 300 H405 M392 287 L405 300 L392 313"/>
+  <path d="M700 300 H755 M742 287 L755 300 L742 313"/>
+  <path d="M1050 300 H1105 M1092 287 L1105 300 L1092 313"/>
+ </g>
+ <rect x="65" y="440" width="1370" height="64" rx="14" fill="#e6edf5"/>
+ <text x="90" y="480" fill="#17365d" font-size="18" font-family="Arial" font-weight="700">Estado:</text>
+ <text x="180" y="480" fill="#197a61" font-size="18" font-family="Arial">CSV / Python verificados</text>
+ <text x="480" y="480" fill="#9a6a14" font-size="18" font-family="Arial">MySQL: ejecución pendiente</text>
+ <text x="840" y="480" fill="#9a6a14" font-size="18" font-family="Arial">Power BI Desktop / PBIX: pendiente</text>
+</g></svg>

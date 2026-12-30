@@ -1,0 +1,57 @@
+name: Validación del proyecto DAC
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar-dataset:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ejecutar controles de calidad
+        run: python scripts/validate_dataset.py
+
+      - name: Publicar resumen de validación
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report_path = Path("evidence/validation_report.json")
+          if report_path.exists():
+              report = json.loads(report_path.read_text(encoding="utf-8"))
+              summary = Path(__import__("os").environ["GITHUB_STEP_SUMMARY"])
+              summary.write_text(
+                  "# Resultado de validación DAC\n\n"
+                  f"- Aprobadas: **{report['passed']}**\n"
+                  f"- Fallidas: **{report['failed']}**\n"
+                  f"- No ejecutadas: **{report['not_run']}**\n\n"
+                  "Las pruebas de MySQL y Power BI Desktop requieren esos entornos y se reportan por separado.\n",
+                  encoding="utf-8"
+              )
+          PY
+
+      - name: Guardar informes como artefacto
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-validacion-dac
+          path: |
+            evidence/validation_report.md
+            evidence/validation_report.json
+            evidence/sha256_manifest.txt
+          if-no-files-found: warn

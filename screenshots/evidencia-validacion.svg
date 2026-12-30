@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<rect width="1200" height="430" rx="24" fill="#f4f7fb"/>
+<text x="60" y="72" font-family="Arial" font-size="32" font-weight="700" fill="#132b49">Resultado de validación automatizada</text>
+<g font-family="Arial">
+ <rect x="60" y="120" width="320" height="190" rx="18" fill="#e4f4ee" stroke="#9bd2bd" stroke-width="2"/>
+ <rect x="440" y="120" width="320" height="190" rx="18" fill="#fcebea" stroke="#e7b5b1" stroke-width="2"/>
+ <rect x="820" y="120" width="320" height="190" rx="18" fill="#fff4dc" stroke="#e9cf91" stroke-width="2"/>
+ <text x="90" y="170" font-size="20" fill="#286c58">APROBADAS</text><text x="90" y="260" font-size="76" font-weight="700" fill="#167a5a">48</text>
+ <text x="470" y="170" font-size="20" fill="#9a4a43">FALLIDAS</text><text x="470" y="260" font-size="76" font-weight="700" fill="#b84b43">0</text>
+ <text x="850" y="170" font-size="20" fill="#8a671e">NO EJECUTADAS</text><text x="850" y="260" font-size="76" font-weight="700" fill="#a8791e">2</text>
+ <text x="60" y="365" font-size="18" fill="#52657d">Pendientes: ejecución SQL en un servidor MySQL y renderizado del PBIX en Power BI Desktop.</text>
+ <text x="60" y="395" font-size="15" fill="#74859a">La validación cubre archivos, estructura, integridad referencial, volúmenes y reproducibilidad de los CSV.</text>
+</g></svg>

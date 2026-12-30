@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="360" viewBox="0 0 1600 360">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1730"/><stop offset="1" stop-color="#142c4c"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d6a84b"/><stop offset="1" stop-color="#f1d28b"/></linearGradient>
+ <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#8ca6c8" opacity=".22"/></pattern>
+</defs>
+<rect width="1600" height="360" rx="28" fill="url(#bg)"/><rect width="1600" height="360" rx="28" fill="url(#dots)"/>
+<circle cx="1370" cy="80" r="210" fill="#2b4c72" opacity=".22"/><circle cx="1450" cy="330" r="210" fill="#d6a84b" opacity=".08"/>
+<rect x="72" y="68" width="116" height="116" rx="26" fill="url(#gold)"/>
+<text x="130" y="143" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="800" fill="#10213a">DAC</text>
+<text x="230" y="112" font-family="Arial,sans-serif" font-size="52" font-weight="800" fill="#ffffff">Gestión y análisis</text>
+<text x="230" y="170" font-family="Arial,sans-serif" font-size="52" font-weight="800" fill="#ffffff">de datos educativos</text>
+<text x="234" y="220" font-family="Arial,sans-serif" font-size="23" fill="#c7d6e8">Colegio Daniel Alcides Carrión · Proyecto demostrativo</text>
+<g font-family="Arial,sans-serif" font-size="18" font-weight="700">
+ <rect x="234" y="260" width="210" height="48" rx="24" fill="#24486c"/><text x="339" y="291" text-anchor="middle" fill="#ffffff">500 estudiantes</text>
+ <rect x="462" y="260" width="190" height="48" rx="24" fill="#24486c"/><text x="557" y="291" text-anchor="middle" fill="#ffffff">MySQL + SQL</text>
+ <rect x="670" y="260" width="180" height="48" rx="24" fill="#24486c"/><text x="760" y="291" text-anchor="middle" fill="#ffffff">Power BI</text>
+ <rect x="868" y="260" width="180" height="48" rx="24" fill="#24486c"/><text x="958" y="291" text-anchor="middle" fill="#ffffff">Python</text>
+</g>
+<text x="1510" y="325" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#a9bfd8">PORTAFOLIO · DATOS SINTÉTICOS</text>
+</svg>

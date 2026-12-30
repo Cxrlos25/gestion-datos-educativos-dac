@@ -3,7 +3,7 @@
 **Resultado de controles de datos y estructura:** PASS
 **Pruebas aprobadas:** 48  |  **Fallidas:** 0  |  **No ejecutadas:** 2
 
-Fecha de ejecucion (UTC): 2026-12-30T00:29:22.535701+00:00
+Fecha de ejecucion (UTC): 2026-12-30T00:35:07.546800+00:00
 
 ## Volumen comprobado
 
@@ -67,8 +67,8 @@ Fecha de ejecucion (UTC): 2026-12-30T00:29:22.535701+00:00
 | Every SQL import path exists | PASS | SQL paths: 13; CSV files: 13 |
 | SQL load keeps foreign-key checks enabled | PASS |  |
 | Power BI quality view defined | PASS |  |
-| Excel workbook opens | PASS |  |
-| Excel expected sheets | PASS | ['Calendario_bimestres', 'Catalogo_cursos', 'Muestra_asistencia', 'Muestra_estudiantes', 'Muestra_notas', 'Reglas', 'Resumen'] |
+| Excel workbook opens | PASS | Resumen, Reglas, Muestra_estudiantes, Muestra_asistencia, Muestra_notas, Catalogo_cursos, Calendario_bimestres |
+| Excel expected sheets | PASS |  |
 | Power BI theme JSON valid | PASS |  |
 | DAX includes core measures | PASS |  |
 | PBIX not misrepresented | PASS | No PBIX included; Power BI Desktop build is pending. |

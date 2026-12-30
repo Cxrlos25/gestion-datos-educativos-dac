@@ -1,6 +1,6 @@
 {
   "project": "Sistema de Gestion y Analisis de Datos Educativos - Colegio Daniel Alcides Carrion",
-  "generated_at_utc": "2026-12-30T00:29:22.535701+00:00",
+  "generated_at_utc": "2026-12-30T00:35:07.546800+00:00",
   "result": "PASS",
   "passed": 48,
   "failed": 0,
@@ -238,12 +238,12 @@
     {
       "test": "Excel workbook opens",
       "status": "PASS",
-      "detail": ""
+      "detail": "Resumen, Reglas, Muestra_estudiantes, Muestra_asistencia, Muestra_notas, Catalogo_cursos, Calendario_bimestres"
     },
     {
       "test": "Excel expected sheets",
       "status": "PASS",
-      "detail": "['Calendario_bimestres', 'Catalogo_cursos', 'Muestra_asistencia', 'Muestra_estudiantes', 'Muestra_notas', 'Reglas', 'Resumen']"
+      "detail": ""
     },
     {
       "test": "Power BI theme JSON valid",
