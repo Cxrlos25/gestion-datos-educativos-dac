@@ -1,0 +1,22 @@
+# Sistema / temporales
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Entornos Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Credenciales y configuraciones locales
+.env
+.env.*
+!.env.example
+config.local.*
+
+# Archivos de trabajo de Power BI temporales
+*.pbix.autorecovery
+*.pbit.autorecovery

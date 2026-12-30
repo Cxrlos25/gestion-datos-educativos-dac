@@ -1,0 +1,19 @@
+id_curso,id_nivel,nombre_curso,estado
+1,1,Matemática,ACTIVO
+2,1,Comunicación,ACTIVO
+3,1,Personal Social,ACTIVO
+4,1,Ciencia y Tecnología,ACTIVO
+5,1,Educación Física,ACTIVO
+6,1,Arte y Cultura,ACTIVO
+7,1,Educación Religiosa,ACTIVO
+8,1,Inglés,ACTIVO
+9,2,Matemática,ACTIVO
+10,2,Comunicación,ACTIVO
+11,2,Inglés,ACTIVO
+12,2,Ciencia y Tecnología,ACTIVO
+13,2,Ciencias Sociales,ACTIVO
+14,2,"Desarrollo Personal, Ciudadanía y Cívica",ACTIVO
+15,2,Educación Física,ACTIVO
+16,2,Arte y Cultura,ACTIVO
+17,2,Educación para el Trabajo,ACTIVO
+18,2,Educación Religiosa,ACTIVO

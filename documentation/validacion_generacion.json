@@ -1,0 +1,35 @@
+{
+  "students": 500,
+  "primary_students": 300,
+  "secondary_students": 200,
+  "sections": 22,
+  "teachers": 30,
+  "courses": 18,
+  "assignments": 196,
+  "periods": 4,
+  "sessions": 180,
+  "attendance_records": 90000,
+  "grade_records": 17600,
+  "grade_min": 5.0,
+  "grade_max": 20.0,
+  "attendance_status_counts": {
+    "FALTA_JUSTIFICADA": 2616,
+    "PRESENTE": 83347,
+    "TARDANZA": 2253,
+    "FALTA_INJUSTIFICADA": 1784
+  },
+  "checks": {
+    "students_500": true,
+    "primary_300_secondary_200": true,
+    "enrollments_500": true,
+    "sessions_180": true,
+    "attendance_90000": true,
+    "grades_17600": true,
+    "assignments_196": true,
+    "unique_student_codes": true,
+    "unique_attendance_pairs": true,
+    "unique_grade_keys": true,
+    "grades_in_range": true
+  },
+  "all_checks_passed": true
+}

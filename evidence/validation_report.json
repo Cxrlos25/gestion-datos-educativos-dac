@@ -1,0 +1,279 @@
+{
+  "project": "Sistema de Gestion y Analisis de Datos Educativos - Colegio Daniel Alcides Carrion",
+  "generated_at_utc": "2026-12-30T00:29:22.535701+00:00",
+  "result": "PASS",
+  "passed": 48,
+  "failed": 0,
+  "not_run": 2,
+  "principal_records": 108600,
+  "counts": {
+    "students": 500,
+    "enrollments": 500,
+    "sections": 22,
+    "teachers": 30,
+    "courses": 18,
+    "assignments": 196,
+    "periods": 4,
+    "sessions": 180,
+    "attendance": 90000,
+    "grades": 17600
+  },
+  "attendance_status_counts": {
+    "PRESENTE": 83348,
+    "TARDANZA": 2253,
+    "FALTA_JUSTIFICADA": 2615,
+    "FALTA_INJUSTIFICADA": 1784
+  },
+  "tests": [
+    {
+      "test": "CSV files present",
+      "status": "PASS",
+      "detail": "13 CSV files found"
+    },
+    {
+      "test": "UTF-8 without BOM",
+      "status": "PASS",
+      "detail": "BOM files: none"
+    },
+    {
+      "test": "LF line endings",
+      "status": "PASS",
+      "detail": "CRLF files: none"
+    },
+    {
+      "test": "500 students",
+      "status": "PASS",
+      "detail": "Observed: 500"
+    },
+    {
+      "test": "300 primary students",
+      "status": "PASS",
+      "detail": "Expected 300 students assigned to primary sections"
+    },
+    {
+      "test": "200 secondary students",
+      "status": "PASS",
+      "detail": "Expected 200 students assigned to secondary sections"
+    },
+    {
+      "test": "22 sections",
+      "status": "PASS",
+      "detail": "Observed: 22"
+    },
+    {
+      "test": "30 fictional teachers",
+      "status": "PASS",
+      "detail": "Observed: 30"
+    },
+    {
+      "test": "18 courses",
+      "status": "PASS",
+      "detail": "Observed: 18"
+    },
+    {
+      "test": "196 course-section assignments",
+      "status": "PASS",
+      "detail": "Observed: 196"
+    },
+    {
+      "test": "4 bimesters",
+      "status": "PASS",
+      "detail": "Observed: 4"
+    },
+    {
+      "test": "180 class sessions",
+      "status": "PASS",
+      "detail": "Observed: 180"
+    },
+    {
+      "test": "90,000 attendance records",
+      "status": "PASS",
+      "detail": "Observed: 90000"
+    },
+    {
+      "test": "17,600 grade records",
+      "status": "PASS",
+      "detail": "Observed: 17600"
+    },
+    {
+      "test": "108,600 principal records",
+      "status": "PASS",
+      "detail": "Observed: 108600"
+    },
+    {
+      "test": "Unique student IDs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Unique student codes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Every student has one 2026 enrollment",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Enrollment foreign keys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Section capacity distribution",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Assignment foreign keys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Assignment course-level consistency",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Assignment teacher specialization consistency",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "45 sessions per bimestre",
+      "status": "PASS",
+      "detail": "{1: 45, 2: 45, 3: 45, 4: 45}"
+    },
+    {
+      "test": "Unique session dates",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Sessions reference valid periods",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Session dates within academic year",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Periods are chronological and non-overlapping",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Unique attendance per enrollment/session",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Attendance foreign keys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Valid attendance statuses",
+      "status": "PASS",
+      "detail": "{'PRESENTE': 83348, 'TARDANZA': 2253, 'FALTA_JUSTIFICADA': 2615, 'FALTA_INJUSTIFICADA': 1784}"
+    },
+    {
+      "test": "Complete attendance matrix",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Unique student/course/period grade",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Grade range 0-20",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Grade period foreign keys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Grade enrollment and assignment foreign keys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Grade assignment belongs to student's section",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Expected grade volume by level/course/period",
+      "status": "PASS",
+      "detail": "Formula: 300x8x4 + 200x10x4 = 17600"
+    },
+    {
+      "test": "Five SQL scripts present",
+      "status": "PASS",
+      "detail": "Observed: 5"
+    },
+    {
+      "test": "Every SQL import path exists",
+      "status": "PASS",
+      "detail": "SQL paths: 13; CSV files: 13"
+    },
+    {
+      "test": "SQL load keeps foreign-key checks enabled",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Power BI quality view defined",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Excel workbook opens",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Excel expected sheets",
+      "status": "PASS",
+      "detail": "['Calendario_bimestres', 'Catalogo_cursos', 'Muestra_asistencia', 'Muestra_estudiantes', 'Muestra_notas', 'Reglas', 'Resumen']"
+    },
+    {
+      "test": "Power BI theme JSON valid",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "DAX includes core measures",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "PBIX not misrepresented",
+      "status": "PASS",
+      "detail": "No PBIX included; Power BI Desktop build is pending."
+    },
+    {
+      "test": "Dataset generation is reproducible",
+      "status": "PASS",
+      "detail": "Dataset regenerado: 500 estudiantes, 90000 asistencias, 17600 calificaciones."
+    },
+    {
+      "test": "MySQL execution",
+      "status": "NOT RUN",
+      "detail": "MySQL client/server is not installed in this environment."
+    },
+    {
+      "test": "Power BI Desktop rendering",
+      "status": "NOT RUN",
+      "detail": "Power BI Desktop is not available in this environment; PBIX and screenshots remain pending."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Colegio Daniel Alcides Carrion",
+  "dataColors": [
+    "#173B63",
+    "#D6A63A",
+    "#2E8B83",
+    "#A84747",
+    "#6B8EAD",
+    "#D9C79B"
+  ],
+  "background": "#F5F7FA",
+  "foreground": "#203247",
+  "tableAccent": "#D6A63A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFace": "Aptos",
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#173B63"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "fontFace": "Aptos",
+            "color": {
+              "solid": {
+                "color": "#203247"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

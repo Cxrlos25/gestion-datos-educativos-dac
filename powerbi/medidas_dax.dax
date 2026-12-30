@@ -1,0 +1,114 @@
+// Medidas DAX - Sistema de Gestion Educativa DAC
+// Ajustar nombres de tablas/campos si se renombran en Power BI.
+// Modelo sugerido: vw_fact_* y vw_dim_*.
+
+Estudiantes matriculados =
+DISTINCTCOUNT ( vw_fact_matricula[id_estudiante] )
+
+Total de asistencias registradas =
+COUNTROWS ( vw_fact_asistencia )
+
+Asistencias puntuales =
+CALCULATE (
+    COUNTROWS ( vw_fact_asistencia ),
+    vw_fact_asistencia[estado_asistencia] = "PRESENTE"
+)
+
+Tardanzas =
+CALCULATE (
+    COUNTROWS ( vw_fact_asistencia ),
+    vw_fact_asistencia[estado_asistencia] = "TARDANZA"
+)
+
+Inasistencias justificadas =
+CALCULATE (
+    COUNTROWS ( vw_fact_asistencia ),
+    vw_fact_asistencia[estado_asistencia] = "FALTA_JUSTIFICADA"
+)
+
+Inasistencias no justificadas =
+CALCULATE (
+    COUNTROWS ( vw_fact_asistencia ),
+    vw_fact_asistencia[estado_asistencia] = "FALTA_INJUSTIFICADA"
+)
+
+Asistencia efectiva % =
+DIVIDE (
+    [Asistencias puntuales] + [Tardanzas],
+    [Total de asistencias registradas],
+    0
+)
+
+Puntualidad % =
+DIVIDE (
+    [Asistencias puntuales],
+    [Total de asistencias registradas],
+    0
+)
+
+Promedio academico =
+AVERAGE ( vw_fact_calificaciones[nota_final] )
+
+Notas evaluadas =
+COUNTROWS ( vw_fact_calificaciones )
+
+Notas aprobatorias =
+CALCULATE (
+    [Notas evaluadas],
+    vw_fact_calificaciones[nota_final] >= 11
+)
+
+Aprobacion % =
+DIVIDE ( [Notas aprobatorias], [Notas evaluadas], 0 )
+
+Estudiantes primaria =
+CALCULATE (
+    [Estudiantes matriculados],
+    vw_dim_seccion[nombre_nivel] = "Primaria"
+)
+
+Estudiantes secundaria =
+CALCULATE (
+    [Estudiantes matriculados],
+    vw_dim_seccion[nombre_nivel] = "Secundaria"
+)
+
+Registros de calificacion validos =
+CALCULATE (
+    COUNTROWS ( vw_fact_calificaciones ),
+    vw_fact_calificaciones[nota_final] >= 0,
+    vw_fact_calificaciones[nota_final] <= 20
+)
+
+Calidad de calificaciones % =
+DIVIDE (
+    [Registros de calificacion validos],
+    [Notas evaluadas],
+    0
+)
+
+
+// Controles de calidad: conectar tambien la vista vw_calidad_datos.
+Controles ejecutados =
+COUNTROWS ( vw_calidad_datos )
+
+Incidencias detectadas =
+SUM ( vw_calidad_datos[incidencias] )
+
+Controles conformes =
+CALCULATE (
+    COUNTROWS ( vw_calidad_datos ),
+    vw_calidad_datos[incidencias] = 0
+)
+
+Controles conformes % =
+DIVIDE ( [Controles conformes], [Controles ejecutados], 0 )
+
+Registros revisados =
+SUM ( vw_calidad_datos[registros_evaluados] )
+
+Controles con incidencias =
+CALCULATE (
+    COUNTROWS ( vw_calidad_datos ),
+    vw_calidad_datos[incidencias] > 0
+)
